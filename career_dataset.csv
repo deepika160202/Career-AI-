@@ -1,0 +1,51 @@
+name,interest,strongest_subject,coding_skill,communication_skill,math_skill,experience_years,preferred_work,career_label
+Alice,Web Development,Programming,High,Medium,Low,0,Remote,Web Developer
+Bob,Data Science,Mathematics,Medium,Low,High,1,Office,Data Scientist
+Carol,Cybersecurity,Networking,High,Low,Medium,2,Office,Cybersecurity Analyst
+David,Mobile Development,Programming,High,Low,Low,0,Remote,Mobile App Developer
+Eve,Machine Learning,Mathematics,High,Low,High,1,Remote,ML Engineer
+Frank,UI/UX Design,Design,Low,High,Low,0,Remote,UI/UX Designer
+Grace,Cloud Computing,Networking,Medium,Medium,Medium,2,Remote,Cloud Engineer
+Henry,Business Analysis,Management,Low,High,Medium,2,Office,Business Analyst
+Iris,Database Admin,Programming,Medium,Low,Medium,1,Office,Database Administrator
+Jack,DevOps,Networking,High,Medium,Medium,2,Remote,DevOps Engineer
+Karen,Web Development,Programming,High,High,Low,1,Remote,Web Developer
+Leo,Data Science,Mathematics,Medium,Medium,High,0,Office,Data Scientist
+Mia,Cybersecurity,Networking,High,Medium,Low,1,Office,Cybersecurity Analyst
+Noah,Mobile Development,Programming,High,Low,Medium,0,Remote,Mobile App Developer
+Olivia,Machine Learning,Mathematics,High,Medium,High,2,Remote,ML Engineer
+Paul,UI/UX Design,Design,Medium,High,Low,1,Remote,UI/UX Designer
+Quinn,Cloud Computing,Networking,High,Medium,Low,1,Remote,Cloud Engineer
+Rachel,Business Analysis,Management,Low,High,High,3,Office,Business Analyst
+Sam,Database Admin,Programming,High,Low,Medium,2,Office,Database Administrator
+Tina,DevOps,Networking,High,Medium,High,1,Remote,DevOps Engineer
+Uma,Web Development,Design,Medium,High,Low,0,Remote,Web Developer
+Victor,Data Science,Mathematics,High,Low,High,2,Office,Data Scientist
+Wendy,Cybersecurity,Programming,High,Low,Medium,2,Office,Cybersecurity Analyst
+Xander,Mobile Development,Design,Medium,Medium,Low,1,Remote,Mobile App Developer
+Yara,Machine Learning,Mathematics,High,Low,High,0,Remote,ML Engineer
+Zoe,UI/UX Design,Design,Low,High,Low,2,Remote,UI/UX Designer
+Aaron,Cloud Computing,Programming,High,Medium,Medium,3,Remote,Cloud Engineer
+Bella,Business Analysis,Management,Low,High,Medium,1,Office,Business Analyst
+Carlos,Database Admin,Mathematics,Medium,Low,High,2,Office,Database Administrator
+Diana,DevOps,Networking,High,Low,Medium,1,Remote,DevOps Engineer
+Ethan,Web Development,Programming,High,Medium,Low,2,Remote,Web Developer
+Fiona,Data Science,Mathematics,Low,Medium,High,1,Office,Data Scientist
+George,Cybersecurity,Networking,Medium,Low,Medium,0,Office,Cybersecurity Analyst
+Hannah,Mobile Development,Programming,High,High,Low,1,Remote,Mobile App Developer
+Ivan,Machine Learning,Mathematics,High,Low,High,3,Remote,ML Engineer
+Julia,UI/UX Design,Design,Medium,High,Low,0,Remote,UI/UX Designer
+Kevin,Cloud Computing,Networking,High,Medium,Low,2,Remote,Cloud Engineer
+Laura,Business Analysis,Management,Low,High,High,2,Office,Business Analyst
+Mike,Database Admin,Programming,Medium,Low,Medium,1,Office,Database Administrator
+Nina,DevOps,Networking,High,High,Medium,2,Remote,DevOps Engineer
+Oscar,Web Development,Design,High,Medium,Low,0,Remote,Web Developer
+Priya,Data Science,Mathematics,High,Medium,High,2,Office,Data Scientist
+Raj,Cybersecurity,Networking,High,Low,Low,1,Office,Cybersecurity Analyst
+Sara,Mobile Development,Programming,High,Medium,Medium,0,Remote,Mobile App Developer
+Tom,Machine Learning,Mathematics,Medium,Low,High,1,Remote,ML Engineer
+Ursula,UI/UX Design,Design,Low,High,Medium,2,Remote,UI/UX Designer
+Vijay,Cloud Computing,Programming,High,Low,Medium,1,Remote,Cloud Engineer
+Wren,Business Analysis,Management,Medium,High,Low,0,Office,Business Analyst
+Xena,Database Admin,Mathematics,High,Low,High,3,Office,Database Administrator
+Yusuf,DevOps,Networking,High,Medium,Medium,2,Remote,DevOps Engineer
