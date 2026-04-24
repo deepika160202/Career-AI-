@@ -19,7 +19,7 @@ import re
 # ── PAGE CONFIG ─────────────────────────────────────────────
 st.set_page_config(
     page_title="CareerAI – Career Guidance System",
-    page_icon="🎯",
+    page_icon="👩🏻‍🎓",
     layout="wide",
     initial_sidebar_state="expanded"
 )
@@ -61,7 +61,7 @@ def signup(email, password, display_name=""):
                             columns=['username', 'password', 'email', 'display_name'])
     df = pd.concat([df, new_user], ignore_index=True)
     df.to_csv("users.csv", index=False)
-    return "Account created successfully ✅"
+    return "Account created successfully 👍🏻"
 
 def login(email_or_user, password):
     try:
