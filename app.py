@@ -330,100 +330,88 @@ LOGIN_CSS = """
 @import url('https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=DM+Sans:wght@400;500&display=swap');
 html, body, [class*="css"] {
     font-family: 'DM Sans', sans-serif !important;
-    background: linear-gradient(135deg, #0d0815 0%, #1a1328 50%, #0d0815 100%) !important;
-    color: #e8dff5 !important;
+    background: #0a0e1a !important;
+    color: #e2e8f0 !important;
 }
 [data-testid="stAppViewContainer"] {
-    background: linear-gradient(135deg, #0d0815 0%, #1a1328 50%, #0d0815 100%) !important;
-    background-image: 
-        radial-gradient(ellipse at 30% 40%, rgba(155,140,196,0.12) 0%, transparent 55%),
-        radial-gradient(ellipse at 80% 70%, rgba(181,163,208,0.08) 0%, transparent 55%),
-        radial-gradient(ellipse at 50% 50%, rgba(139,108,180,0.05) 0%, transparent 60%) !important;
+    background: #0a0e1a !important;
+    background-image: radial-gradient(ellipse at 30% 40%, rgba(99,102,241,0.15) 0%, transparent 55%),
+                      radial-gradient(ellipse at 80% 70%, rgba(139,92,246,0.1) 0%, transparent 55%) !important;
 }
 [data-testid="stHeader"] { display: none !important; }
 [data-testid="stSidebar"] { display: none !important; }
 
 .stTextInput > div > div > input {
-    background: rgba(30,25,45,0.8) !important;
-    border: 1.5px solid rgba(155,140,196,0.6) !important;
-    border-radius: 14px !important;
-    color: #e8dff5 !important;
-    padding: 14px 18px !important;
+    background: #1a2035 !important;
+    border: 1px solid rgba(99,102,241,0.4) !important;
+    border-radius: 12px !important;
+    color: #e2e8f0 !important;
+    padding: 12px 16px !important;
     font-size: 0.95rem !important;
-    transition: all 0.3s !important;
 }
 .stTextInput > div > div > input:focus {
-    border-color: #b5a3d0 !important;
-    box-shadow: 0 0 0 4px rgba(181,163,208,0.3) !important;
-    background: rgba(30,25,45,0.95) !important;
+    border-color: #6366f1 !important;
+    box-shadow: 0 0 0 3px rgba(99,102,241,0.2) !important;
 }
-.stTextInput > div > div > input::placeholder {
-    color: rgba(232,223,245,0.4) !important;
-}
-.stTextInput label { color: #c5b5e0 !important; font-weight: 600 !important; font-size: 0.92rem !important; }
+.stTextInput label { color: #a5b4fc !important; font-weight: 500 !important; }
 
-.stRadio [data-testid="stMarkdownContainer"] p { color: #d4c5e0 !important; }
-.stRadio label { color: #d4c5e0 !important; font-weight: 500 !important; }
-.stCheckbox label { color: #c5b5e0 !important; font-size: 0.88rem !important; font-weight: 500 !important; }
+.stRadio [data-testid="stMarkdownContainer"] p { color: #c7d2fe !important; }
+.stRadio label { color: #c7d2fe !important; }
+.stCheckbox label { color: #7c85c8 !important; font-size: 0.88rem !important; }
 
 .stButton > button {
-    background: linear-gradient(135deg, #8b7ba3 0%, #9b8cc4 100%) !important;
-    color: #ffffff !important;
+    background: linear-gradient(135deg, #6366f1, #8b5cf6) !important;
+    color: white !important;
     border: none !important;
-    border-radius: 14px !important;
+    border-radius: 12px !important;
     font-weight: 700 !important;
     font-size: 1rem !important;
-    padding: 0.8rem !important;
+    padding: 0.7rem !important;
     width: 100% !important;
-    box-shadow: 0 8px 24px rgba(155,140,196,0.4) !important;
+    box-shadow: 0 0 20px rgba(99,102,241,0.4) !important;
     transition: all 0.3s !important;
-    letter-spacing: 0.3px;
 }
 .stButton > button:hover {
-    opacity: 0.9 !important;
-    transform: translateY(-2px) !important;
-    box-shadow: 0 12px 36px rgba(181,163,208,0.6) !important;
-}
-.stButton > button:active {
-    transform: translateY(0) !important;
-}
-
-/* Tab styling */
-.stRadio > div { 
-    display: flex; 
-    gap: 32px; 
-    margin-bottom: 20px;
-}
-.stRadio [role="radiogroup"] {
-    display: flex !important;
-    gap: 32px !important;
+    opacity: 0.88 !important;
+    box-shadow: 0 0 30px rgba(139,92,246,0.5) !important;
 }
 
 /* Google-style divider */
 .or-divider {
     display: flex; align-items: center; gap: 12px;
-    color: #4b5563; font-size: 0.82rem; margin: 20px 0 20px;
-    font-weight: 500;
+    color: #4b5563; font-size: 0.85rem; margin: 16px 0;
 }
 .or-divider::before, .or-divider::after {
     content: ''; flex: 1;
-    height: 1px; background: rgba(99,102,241,0.25);
+    height: 1px; background: rgba(99,102,241,0.2);
 }
+
+/* Google button styling */
+.google-btn {
+    display: flex; align-items: center; justify-content: center;
+    gap: 10px; width: 100%;
+    background: #1a2035 !important;
+    border: 1px solid rgba(99,102,241,0.35) !important;
+    border-radius: 12px !important;
+    padding: 12px 20px !important;
+    color: #e2e8f0 !important; font-weight: 500;
+    font-size: 0.95rem; cursor: pointer;
+    transition: all 0.2s;
+}
+.google-btn:hover { background: #1e2749 !important; border-color: #6366f1 !important; }
 
 .login-card {
-    background: rgba(20,15,35,0.9);
-    border: 1.5px solid rgba(155,140,196,0.4);
-    border-radius: 28px;
-    padding: 44px 40px;
-    box-shadow: 0 25px 80px rgba(0,0,0,0.8), 0 0 60px rgba(155,140,196,0.15);
-    backdrop-filter: blur(10px);
+    background: linear-gradient(135deg, #111827 0%, #0f1629 100%);
+    border: 1px solid rgba(99,102,241,0.25);
+    border-radius: 24px;
+    padding: 36px 32px;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.4), 0 0 40px rgba(99,102,241,0.08);
 }
 
-hr { border-color: rgba(99,102,241,0.2) !important; }
-.stSuccess { background: rgba(16,185,129,0.12) !important; color: #6ee7b7 !important; border-color: #10b981 !important; border-radius: 12px !important; }
-.stError   { background: rgba(239,68,68,0.12) !important;  color: #fca5a5 !important; border-color: #ef4444 !important; border-radius: 12px !important; }
-.stInfo    { background: rgba(99,102,241,0.12) !important; color: #a5b4fc !important; border-color: #6366f1 !important; border-radius: 12px !important; }
-.stWarning { background: rgba(245,158,11,0.12) !important; color: #fcd34d !important; border-color: #f59e0b !important; border-radius: 12px !important; }
+hr { border-color: rgba(99,102,241,0.15) !important; }
+.stSuccess { background: rgba(16,185,129,0.12) !important; color: #6ee7b7 !important; border-color: #10b981 !important; }
+.stError   { background: rgba(239,68,68,0.12) !important;  color: #fca5a5 !important; border-color: #ef4444 !important; }
+.stInfo    { background: rgba(99,102,241,0.12) !important; color: #a5b4fc !important; border-color: #6366f1 !important; }
 </style>
 """
 
@@ -435,10 +423,11 @@ if not st.session_state["logged_in"]:
     with center_col:
         # Logo + brand
         st.markdown("""
-        <div style='text-align:center; margin: 60px 0 40px; animation: fadeIn 0.8s ease-in;'>
-            <h1 style='font-family:Syne,sans-serif; color:#ffffff;
-                       font-size:3.2rem; margin:0; letter-spacing:-1px; font-weight:800;'>CareerAI</h1>
-            <p style='color:#b5a3d0; font-size:1.1rem; margin:12px 0 0; font-weight:500; letter-spacing:0.3px;'>
+        <div style='text-align:center; margin: 40px 0 28px;'>
+            <div style='font-size:3.5rem; margin-bottom:8px;'>👩🏻‍💻</div>
+            <h1 style='font-family:Syne,sans-serif; color:#e2e8f0;
+                       font-size:2rem; margin:0; letter-spacing:-0.5px;'>CareerAI</h1>
+            <p style='color:#6366f1; font-size:0.9rem; margin:4px 0 0;'>
                 AI-Powered Career Guidance
             </p>
         </div>
@@ -455,13 +444,11 @@ if not st.session_state["logged_in"]:
 
         # ── LOGIN FORM ───────────────────────────────────────
         if tab_choice == "Sign In":
-            email_input = st.text_input("📧 Email address", placeholder="you@gmail.com", key="signin_email")
-            pass_input  = st.text_input("🔒 Password", type="password", placeholder="••••••••", key="signin_pass")
-            remember    = st.checkbox("Keep me signed in", key="signin_remember")
+            email_input = st.text_input("📧 Email address", placeholder="you@gmail.com")
+            pass_input  = st.text_input("🔒 Password", type="password", placeholder="••••••••")
+            remember    = st.checkbox("Keep me signed in")
 
-            st.markdown("<br>", unsafe_allow_html=True)
-            
-            if st.button("Sign In →", use_container_width=True):
+            if st.button("Sign In →"):
                 if not email_input or not pass_input:
                     st.error("Please fill in all fields.")
                 elif not is_valid_email(email_input):
@@ -482,13 +469,11 @@ if not st.session_state["logged_in"]:
 
         # ── SIGNUP FORM ──────────────────────────────────────
         else:
-            new_name  = st.text_input("👤 Full Name", placeholder="Aryan Sharma", key="signup_name")
-            new_email = st.text_input("📧 Email address", placeholder="you@gmail.com", key="signup_email")
-            new_pass  = st.text_input("🔒 Create Password", type="password", placeholder="Min. 6 characters", key="signup_pass")
+            new_name  = st.text_input("👤 Full Name", placeholder="Aryan Sharma")
+            new_email = st.text_input("📧 Email address", placeholder="you@gmail.com")
+            new_pass  = st.text_input("🔒 Create Password", type="password", placeholder="Min. 6 characters")
 
-            st.markdown("<br>", unsafe_allow_html=True)
-            
-            if st.button("Create Account →", use_container_width=True):
+            if st.button("Create Account →"):
                 if not new_email or not new_pass or not new_name:
                     st.warning("Please fill in all fields.")
                 elif not is_valid_email(new_email):
@@ -499,15 +484,15 @@ if not st.session_state["logged_in"]:
                     msg = signup(new_email, new_pass, new_name)
                     if "✅" in msg:
                         st.success(msg)
-                        st.info("Account created! You can now sign in. 🚀")
+                        st.info("Account created! You can now sign in. 👍🏻")
                     else:
                         st.error(msg)
 
         st.markdown("</div>", unsafe_allow_html=True)
 
         st.markdown("""
-        <p style='text-align:center; color:#8b7ba8; font-size:0.75rem; margin-top:28px; line-height:1.5;'>
-            By continuing you agree to CareerAI's<br><span style="color:#b5a3d0;">Terms of Service</span> & <span style="color:#b5a3d0;">Privacy Policy</span>
+        <p style='text-align:center; color:#4b5563; font-size:0.78rem; margin-top:20px;'>
+            By continuing you agree to CareerAI's Terms & Privacy Policy
         </p>
         """, unsafe_allow_html=True)
 
@@ -1028,7 +1013,7 @@ df, df_encoded, le_dict, lr_model, rf_model, results = initialize_models()
 with st.sidebar:
     st.markdown("""
     <div style='text-align:center; padding:20px 0 10px;'>
-        <div style='font-size:3rem; filter:drop-shadow(0 0 12px rgba(99,102,241,0.6));'>🎯</div>
+        <div style='font-size:3rem; filter:drop-shadow(0 0 12px rgba(99,102,241,0.6));'>👩🏻‍🎓</div>
         <h2 style='font-family:Syne,sans-serif; color:#e2e8f0; margin:8px 0 4px;'>CareerAI</h2>
         <p style='color:#6366f1; font-size:0.82rem;'>AI-Powered Career Guidance</p>
     </div>
@@ -1069,7 +1054,7 @@ with st.sidebar:
     page = st.radio(
         "📌 Navigate",
         ["🔮 Career Predictor", "📚 Course Recommender",
-         "🗺️ Skill Roadmap", "📊 Model Analytics", "📡 Live Dashboard"],
+         "🗺️ Skill Roadmap", "📊 Model Analytics", "📈 Live Dashboard"],
         label_visibility="collapsed"
     )
 
@@ -1134,10 +1119,10 @@ if page == "🔮 Career Predictor":
         preferred_work       = st.selectbox("🏢 Preferred Work Mode", ["Remote", "Office"])
         model_choice         = st.selectbox("🤖 Select ML Model", ["Random Forest", "Logistic Regression"])
 
-        predict_btn = st.button("🎯 Predict My Career Path")
+        predict_btn = st.button("🧠 Predict My Career Path")
 
     with col_result:
-        st.markdown("<div class='section-header'>🎯 Prediction Result</div>", unsafe_allow_html=True)
+        st.markdown("<div class='section-header'>🧠 Prediction Result</div>", unsafe_allow_html=True)
 
         if predict_btn:
             user_input = {
@@ -1205,7 +1190,7 @@ if page == "🔮 Career Predictor":
             st.markdown("""
             <div style='background:rgba(99,102,241,0.06); border:2px dashed rgba(99,102,241,0.3);
                         border-radius:16px; padding:40px; text-align:center; margin-top:20px;'>
-                <div style='font-size:3rem; margin-bottom:16px;'>🎯</div>
+                <div style='font-size:3rem; margin-bottom:16px;'>💼</div>
                 <p style='color:#6b7280; font-size:1rem;'>
                     Fill in your profile on the left and click<br>
                     <strong style='color:#6366f1;'>Predict My Career Path</strong>
