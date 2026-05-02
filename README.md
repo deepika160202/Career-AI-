@@ -130,3 +130,4 @@ Best Model → Career Prediction → Recommendations
 - **Domain**: AI / Machine Learning / Career Guidance
 - **Algorithm**: Supervised Classification
 - **Dataset**: Manual (domain knowledge-based)
+"# Career-AI-" 
